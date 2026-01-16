@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Aarini"
 include(":app")
- 
